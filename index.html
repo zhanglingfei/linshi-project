@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIを活用したレガシーシステムマイグレーション提案書</title>
+    <style>
+        @page {
+            size: A4 landscape;
+            margin: 20mm;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 11px;
+            line-height: 1.4;
+            color: #333;
+            background: #fff;
+        }
+        .container {
+            display: flex;
+            height: 100vh;
+            gap: 2mm;
+        }
+        .left-panel, .right-panel {
+            flex: 1;
+            padding: 15px;
+            overflow-y: auto;
+        }
+        .left-panel {
+            background: linear-gradient(135deg, #f8f9ff 0%, #e8f0ff 100%);
+            border-right: 2px solid #ddd;
+        }
+        .right-panel {
+            background: linear-gradient(135deg, #fff8f8 0%, #ffe8e8 100%);
+        }
+        h1 {
+            font-size: 18px;
+            color: #2c5aa0;
+            margin-bottom: 15px;
+            text-align: center;
+            padding: 10px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h2 {
+            font-size: 14px;
+            color: #2c5aa0;
+            margin: 12px 0 8px 0;
+            border-bottom: 2px solid #2c5aa0;
+            padding-bottom: 3px;
+        }
+        h3 {
+            font-size: 12px;
+            color: #444;
+            margin: 10px 0 5px 0;
+            font-weight: bold;
+        }
+        .section {
+            margin-bottom: 15px;
+            background: white;
+            padding: 10px;
+            border-radius: 6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .highlight-box {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 8px;
+            border-radius: 4px;
+            margin: 8px 0;
+        }
+        .benefit-box {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            padding: 8px;
+            border-radius: 4px;
+            margin: 5px 0;
+        }
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 8px 0;
+            font-size: 10px;
+        }
+        .comparison-table th, .comparison-table td {
+            border: 1px solid #ddd;
+            padding: 6px;
+            text-align: left;
+        }
+        .comparison-table th {
+            background: #f8f9fa;
+            font-weight: bold;
+        }
+        .cost-estimate {
+            background: #e3f2fd;
+            border: 2px solid #2196f3;
+            padding: 10px;
+            border-radius: 6px;
+            margin: 10px 0;
+            text-align: center;
+        }
+        ul {
+            margin: 5px 0 5px 20px;
+        }
+        li {
+            margin: 3px 0;
+        }
+        .footer {
+            position: fixed;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 9px;
+            color: #666;
+        }
+        .ai-badge {
+            display: inline-block;
+            background: #4CAF50;
+            color: white;
+            padding: 2px 6px;
+            border-radius: 10px;
+            font-size: 9px;
+            margin: 0 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Japanese Left Panel -->
+        <div class="left-panel">
+            <h1>AIを活用したレガシーシステムマイグレーション提案書</h1>
+            
+            <div class="section">
+                <h2>プロジェクト概要</h2>
+                <div class="highlight-box">
+                    <strong>対象:</strong> 年商4000億円規模上場企業様<br>
+                    <strong>目的:</strong> 開発環境マイグレーション（5年延命）<br>
+                    <strong>時期:</strong> 2026年4月以降実施予定
+                </div>
+                
+                <h3>マイグレーション対象</h3>
+                <ul>
+                    <li>Visual Studio 2015 → 2022 Professional</li>
+                    <li>ComponentOne Enterprise 2015J V3 → 2025J V1</li>
+                    <li>InputMan WindowsForms 8.0 → 12.1J</li>
+                    <li>SQL Server 2019 → 2022</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>AI活用によるマイグレーション手法</h2>
+                
+                <h3>1. コード自動解析・変換 <span class="ai-badge">AI</span></h3>
+                <ul>
+                    <li>静的コード解析による依存関係マッピング</li>
+                    <li>API変更点の自動検出・置換提案</li>
+                    <li>コンポーネント互換性チェック</li>
+                </ul>
+                
+                <h3>2. テストケース自動生成 <span class="ai-badge">AI</span></h3>
+                <ul>
+                    <li>既存コードからの単体テスト自動生成</li>
+                    <li>回帰テストシナリオ作成</li>
+                    <li>データマイグレーション検証スクリプト</li>
+                </ul>
+                
+                <h3>3. ドキュメント自動生成 <span class="ai-badge">AI</span></h3>
+                <ul>
+                    <li>変更点サマリーレポート</li>
+                    <li>マイグレーション手順書</li>
+                    <li>影響範囲分析書</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>従来手法との比較</h2>
+                <table class="comparison-table">
+                    <tr>
+                        <th>項目</th>
+                        <th>従来手法</th>
+                        <th>AI活用手法</th>
+                    </tr>
+                    <tr>
+                        <td>解析精度</td>
+                        <td>人的ミスリスク</td>
+                        <td>網羅的・一貫性保証</td>
+                    </tr>
+                    <tr>
+                        <td>作業時間</td>
+                        <td>3-4ヶ月</td>
+                        <td>1.5-2ヶ月</td>
+                    </tr>
+                    <tr>
+                        <td>テスト網羅</td>
+                        <td>経験依存</td>
+                        <td>自動生成で高網羅</td>
+                    </tr>
+                    <tr>
+                        <td>品質保証</td>
+                        <td>レビュー依存</td>
+                        <td>自動検証機能</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="section">
+                <h2>コスト・品質への影響</h2>
+                
+                <div class="benefit-box">
+                    <strong>コストメリット:</strong>
+                    <ul>
+                        <li>開発工数 40-50% 削減見込み</li>
+                        <li>テスト工数 60% 削減</li>
+                        <li>ドキュメント作成工数 70% 削減</li>
+                    </ul>
+                </div>
+                
+                <div class="benefit-box">
+                    <strong>品質メリット:</strong>
+                    <ul>
+                        <li>人的ミス 80% 削減</li>
+                        <li>見落とし箇所の網羅的検出</li>
+                        <li>一貫性のある変更適用</li>
+                        <li>自動回帰テストによる品質保証</li>
+                    </ul>
+                </div>
+
+                <div class="cost-estimate">
+                    <strong>概算見積比較</strong><br>
+                    従来手法: 800-1000万円<br>
+                    AI活用: <strong>500-650万円</strong><br>
+                    <span style="color: #4CAF50; font-weight: bold;">約35-40%コスト削減</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chinese Right Panel -->
+        <div class="right-panel">
+            <h1>基于AI的遗留系统迁移提案书</h1>
+            
+            <div class="section">
+                <h2>项目概况</h2>
+                <div class="highlight-box">
+                    <strong>对象:</strong> 年营收4000亿日元规模上市企业<br>
+                    <strong>目标:</strong> 开发环境迁移（延续5年生命周期）<br>
+                    <strong>时期:</strong> 2026年4月以后实施预定
+                </div>
+                
+                <h3>迁移对象</h3>
+                <ul>
+                    <li>Visual Studio 2015 → 2022 Professional</li>
+                    <li>ComponentOne Enterprise 2015J V3 → 2025J V1</li>
+                    <li>InputMan WindowsForms 8.0 → 12.1J</li>
+                    <li>SQL Server 2019 → 2022</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>AI驱动的迁移方法</h2>
+                
+                <h3>1. 代码自动分析·转换 <span class="ai-badge">AI</span></h3>
+                <ul>
+                    <li>静态代码分析实现依赖关系映射</li>
+                    <li>API变更点自动检测·替换建议</li>
+                    <li>组件兼容性检查</li>
+                </ul>
+                
+                <h3>2. 测试用例自动生成 <span class="ai-badge">AI</span></h3>
+                <ul>
+                    <li>从现有代码自动生成单元测试</li>
+                    <li>回归测试场景创建</li>
+                    <li>数据迁移验证脚本</li>
+                </ul>
+                
+                <h3>3. 文档自动生成 <span class="ai-badge">AI</span></h3>
+                <ul>
+                    <li>变更点总结报告</li>
+                    <li>迁移操作手册</li>
+                    <li>影响范围分析书</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>与传统方法的比较</h2>
+                <table class="comparison-table">
+                    <tr>
+                        <th>项目</th>
+                        <th>传统方法</th>
+                        <th>AI活用方法</th>
+                    </tr>
+                    <tr>
+                        <td>分析精度</td>
+                        <td>人为错误风险</td>
+                        <td>全面性·一致性保证</td>
+                    </tr>
+                    <tr>
+                        <td>作业时间</td>
+                        <td>3-4个月</td>
+                        <td>1.5-2个月</td>
+                    </tr>
+                    <tr>
+                        <td>测试覆盖</td>
+                        <td>依赖经验</td>
+                        <td>自动生成高覆盖</td>
+                    </tr>
+                    <tr>
+                        <td>质量保证</td>
+                        <td>依赖审查</td>
+                        <td>自动验证功能</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="section">
+                <h2>成本·质量影响</h2>
+                
+                <div class="benefit-box">
+                    <strong>成本优势:</strong>
+                    <ul>
+                        <li>开发工时削减40-50%</li>
+                        <li>测试工时削减60%</li>
+                        <li>文档制作工时削减70%</li>
+                    </ul>
+                </div>
+                
+                <div class="benefit-box">
+                    <strong>质量优势:</strong>
+                    <ul>
+                        <li>人为错误削减80%</li>
+                        <li>全面检测遗漏部分</li>
+                        <li>一致性的变更应用</li>
+                        <li>自动回归测试保证质量</li>
+                    </ul>
+                </div>
+
+                <div class="cost-estimate">
+                    <strong>概算见积比较</strong><br>
+                    传统方法: 800-1000万日元<br>
+                    AI活用: <strong>500-650万日元</strong><br>
+                    <span style="color: #4CAF50; font-weight: bold;">约35-40%成本削减</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>实施优势与风险</h2>
+                
+                <h3>主要优势</h3>
+                <div class="benefit-box">
+                    <ul>
+                        <li><strong>精度提升:</strong> AI分析确保零遗漏</li>
+                        <li><strong>速度提升:</strong> 自动化处理大幅缩短周期</li>
+                        <li><strong>成本控制:</strong> 工时削减带来显著成本优势</li>
+                        <li><strong>质量保证:</strong> 自动测试确保迁移质量</li>
+                    </ul>
+                </div>
+                
+                <h3>潜在风险与对策</h3>
+                <ul>
+                    <li><strong>AI工具依赖:</strong> 配备经验丰富工程师监督</li>
+                    <li><strong>特殊逻辑处理:</strong> 人工审核复杂业务逻辑</li>
+                    <li><strong>性能优化:</strong> 迁移后性能验证与调优</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        System Life Corporation - AI-Powered Legacy System Migration Proposal | 2025
+    </div>
+</body>
+</html>
